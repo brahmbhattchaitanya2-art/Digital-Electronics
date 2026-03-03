@@ -1,0 +1,263 @@
+<circuit>
+<CurrentPage>0</CurrentPage>
+<page 0>
+<PageViewport>-165.557,24.5114,-112.273,-1.19394</PageViewport>
+<gate>
+<ID>11</ID>
+<type>BE_JKFF_LOW</type>
+<position>-139,14</position>
+<input>
+<ID>J</ID>7 </input>
+<input>
+<ID>K</ID>9 </input>
+<output>
+<ID>Q</ID>13 </output>
+<input>
+<ID>clock</ID>8 </input>
+<output>
+<ID>nQ</ID>14 </output>
+<gparam>angle 0.0</gparam>
+<lparam>SYNC_CLEAR false</lparam>
+<lparam>SYNC_SET false</lparam></gate>
+<gate>
+<ID>13</ID>
+<type>BB_CLOCK</type>
+<position>-159.5,6.5</position>
+<output>
+<ID>CLK</ID>12 </output>
+<gparam>angle 0.0</gparam>
+<lparam>HALF_CYCLE 5</lparam></gate>
+<gate>
+<ID>15</ID>
+<type>BB_CLOCK</type>
+<position>-159.5,20.5</position>
+<output>
+<ID>CLK</ID>10 </output>
+<gparam>angle 0.0</gparam>
+<lparam>HALF_CYCLE 7</lparam></gate>
+<gate>
+<ID>17</ID>
+<type>BB_CLOCK</type>
+<position>-159.5,14</position>
+<output>
+<ID>CLK</ID>11 </output>
+<gparam>angle 0.0</gparam>
+<lparam>HALF_CYCLE 10</lparam></gate>
+<gate>
+<ID>19</ID>
+<type>DA_FROM</type>
+<position>-144,16</position>
+<input>
+<ID>IN_0</ID>7 </input>
+<gparam>angle 0.0</gparam>
+<lparam>JUNCTION_ID J</lparam></gate>
+<gate>
+<ID>21</ID>
+<type>DA_FROM</type>
+<position>-144,14</position>
+<input>
+<ID>IN_0</ID>8 </input>
+<gparam>angle 0.0</gparam>
+<lparam>JUNCTION_ID clk</lparam></gate>
+<gate>
+<ID>23</ID>
+<type>DA_FROM</type>
+<position>-144,12</position>
+<input>
+<ID>IN_0</ID>9 </input>
+<gparam>angle 0.0</gparam>
+<lparam>JUNCTION_ID K</lparam></gate>
+<gate>
+<ID>25</ID>
+<type>DE_TO</type>
+<position>-153.5,20.5</position>
+<input>
+<ID>IN_0</ID>10 </input>
+<gparam>angle 0.0</gparam>
+<lparam>JUNCTION_ID J</lparam></gate>
+<gate>
+<ID>27</ID>
+<type>DE_TO</type>
+<position>-153.5,14</position>
+<input>
+<ID>IN_0</ID>11 </input>
+<gparam>angle 0.0</gparam>
+<lparam>JUNCTION_ID clk</lparam></gate>
+<gate>
+<ID>29</ID>
+<type>DE_TO</type>
+<position>-153.5,6.5</position>
+<input>
+<ID>IN_0</ID>12 </input>
+<gparam>angle 0.0</gparam>
+<lparam>JUNCTION_ID K</lparam></gate>
+<gate>
+<ID>31</ID>
+<type>DE_TO</type>
+<position>-134,16</position>
+<input>
+<ID>IN_0</ID>13 </input>
+<gparam>angle 0.0</gparam>
+<lparam>JUNCTION_ID q</lparam></gate>
+<gate>
+<ID>33</ID>
+<type>DE_TO</type>
+<position>-134,12</position>
+<input>
+<ID>IN_0</ID>14 </input>
+<gparam>angle 0.0</gparam>
+<lparam>JUNCTION_ID q'</lparam></gate>
+<wire>
+<ID>7</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>-142,16,-142,16</points>
+<connection>
+<GID>11</GID>
+<name>J</name></connection>
+<intersection>16 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>-142,16,-142,16</points>
+<connection>
+<GID>19</GID>
+<name>IN_0</name></connection>
+<intersection>-142 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>8</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>-142,14,-142,14</points>
+<connection>
+<GID>11</GID>
+<name>clock</name></connection>
+<intersection>14 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>-142,14,-142,14</points>
+<connection>
+<GID>21</GID>
+<name>IN_0</name></connection>
+<intersection>-142 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>9</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>-142,12,-142,12</points>
+<connection>
+<GID>11</GID>
+<name>K</name></connection>
+<intersection>12 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>-142,12,-142,12</points>
+<connection>
+<GID>23</GID>
+<name>IN_0</name></connection>
+<intersection>-142 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>10</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>-155.5,20.5,-155.5,20.5</points>
+<connection>
+<GID>25</GID>
+<name>IN_0</name></connection>
+<connection>
+<GID>15</GID>
+<name>CLK</name></connection></vsegment></shape></wire>
+<wire>
+<ID>11</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>-155.5,14,-155.5,14</points>
+<connection>
+<GID>17</GID>
+<name>CLK</name></connection>
+<intersection>14 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>-155.5,14,-155.5,14</points>
+<connection>
+<GID>27</GID>
+<name>IN_0</name></connection>
+<intersection>-155.5 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>12</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>-155.5,6.5,-155.5,6.5</points>
+<intersection>6.5 1</intersection>
+<intersection>6.5 2</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>-155.5,6.5,-155.5,6.5</points>
+<connection>
+<GID>29</GID>
+<name>IN_0</name></connection>
+<intersection>-155.5 0</intersection></hsegment>
+<hsegment>
+<ID>2</ID>
+<points>-155.5,6.5,-155.5,6.5</points>
+<connection>
+<GID>13</GID>
+<name>CLK</name></connection>
+<intersection>-155.5 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>13</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>-136,16,-136,16</points>
+<connection>
+<GID>11</GID>
+<name>Q</name></connection>
+<intersection>16 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>-136,16,-136,16</points>
+<connection>
+<GID>31</GID>
+<name>IN_0</name></connection>
+<intersection>-136 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>14</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>-136,12,-136,12</points>
+<connection>
+<GID>11</GID>
+<name>nQ</name></connection>
+<intersection>12 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>-136,12,-136,12</points>
+<connection>
+<GID>33</GID>
+<name>IN_0</name></connection>
+<intersection>-136 0</intersection></hsegment></shape></wire></page 0>
+<page 1>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 1>
+<page 2>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 2>
+<page 3>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 3>
+<page 4>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 4>
+<page 5>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 5>
+<page 6>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 6>
+<page 7>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 7>
+<page 8>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 8>
+<page 9>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 9></circuit>

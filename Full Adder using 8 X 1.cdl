@@ -1,0 +1,880 @@
+<circuit>
+<CurrentPage>0</CurrentPage>
+<page 0>
+<PageViewport>28.0278,-0.626347,107.395,-38.9148</PageViewport>
+<gate>
+<ID>2</ID>
+<type>AA_LABEL</type>
+<position>40,5</position>
+<gparam>LABEL_TEXT Full Adder using 8 X 1</gparam>
+<gparam>TEXT_HEIGHT 4</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>19</ID>
+<type>AI_MUX_8x1</type>
+<position>17.5,-26</position>
+<input>
+<ID>IN_0</ID>32 </input>
+<input>
+<ID>IN_1</ID>31 </input>
+<input>
+<ID>IN_2</ID>30 </input>
+<input>
+<ID>IN_3</ID>29 </input>
+<input>
+<ID>IN_4</ID>28 </input>
+<input>
+<ID>IN_5</ID>27 </input>
+<input>
+<ID>IN_6</ID>26 </input>
+<input>
+<ID>IN_7</ID>25 </input>
+<output>
+<ID>OUT</ID>36 </output>
+<input>
+<ID>SEL_0</ID>35 </input>
+<input>
+<ID>SEL_1</ID>34 </input>
+<input>
+<ID>SEL_2</ID>33 </input>
+<gparam>angle 0.0</gparam>
+<lparam>INPUT_BITS 8</lparam></gate>
+<gate>
+<ID>32</ID>
+<type>AA_LABEL</type>
+<position>16,-41</position>
+<gparam>LABEL_TEXT 8 X 1</gparam>
+<gparam>TEXT_HEIGHT 2</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>34</ID>
+<type>AA_TOGGLE</type>
+<position>6.5,-14.5</position>
+<output>
+<ID>OUT_0</ID>25 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>36</ID>
+<type>AA_TOGGLE</type>
+<position>3,-16.5</position>
+<output>
+<ID>OUT_0</ID>26 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 0</lparam></gate>
+<gate>
+<ID>37</ID>
+<type>AA_TOGGLE</type>
+<position>2,-19</position>
+<output>
+<ID>OUT_0</ID>27 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 0</lparam></gate>
+<gate>
+<ID>39</ID>
+<type>AA_TOGGLE</type>
+<position>-1,-22</position>
+<output>
+<ID>OUT_0</ID>28 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>41</ID>
+<type>AA_TOGGLE</type>
+<position>-4.5,-24.5</position>
+<output>
+<ID>OUT_0</ID>29 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 0</lparam></gate>
+<gate>
+<ID>43</ID>
+<type>AA_TOGGLE</type>
+<position>-5,-27</position>
+<output>
+<ID>OUT_0</ID>30 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>45</ID>
+<type>AA_TOGGLE</type>
+<position>-5,-29.5</position>
+<output>
+<ID>OUT_0</ID>31 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>47</ID>
+<type>AA_TOGGLE</type>
+<position>-4,-32.5</position>
+<output>
+<ID>OUT_0</ID>32 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 0</lparam></gate>
+<gate>
+<ID>49</ID>
+<type>AA_TOGGLE</type>
+<position>14.5,-12</position>
+<output>
+<ID>OUT_0</ID>33 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 270</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>51</ID>
+<type>AA_TOGGLE</type>
+<position>17.5,-12.5</position>
+<output>
+<ID>OUT_0</ID>34 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 270</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>53</ID>
+<type>AA_TOGGLE</type>
+<position>20,-13</position>
+<output>
+<ID>OUT_0</ID>35 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 270</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>55</ID>
+<type>GA_LED</type>
+<position>21.5,-26</position>
+<input>
+<ID>N_in0</ID>36 </input>
+<gparam>LED_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>57</ID>
+<type>AA_LABEL</type>
+<position>26,-25</position>
+<gparam>LABEL_TEXT s</gparam>
+<gparam>TEXT_HEIGHT 1</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>59</ID>
+<type>AA_LABEL</type>
+<position>14.5,-9</position>
+<gparam>LABEL_TEXT Cin</gparam>
+<gparam>TEXT_HEIGHT 1</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>61</ID>
+<type>AA_LABEL</type>
+<position>18,-9.5</position>
+<gparam>LABEL_TEXT B</gparam>
+<gparam>TEXT_HEIGHT 1</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>63</ID>
+<type>AA_LABEL</type>
+<position>20,-10.5</position>
+<gparam>LABEL_TEXT A</gparam>
+<gparam>TEXT_HEIGHT 1</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>65</ID>
+<type>AA_LABEL</type>
+<position>1.5,-35.5</position>
+<gparam>LABEL_TEXT 0 start from bottom</gparam>
+<gparam>TEXT_HEIGHT 2</gparam>
+<gparam>angle 0</gparam></gate>
+<gate>
+<ID>66</ID>
+<type>AI_MUX_8x1</type>
+<position>71.5,-23.5</position>
+<input>
+<ID>IN_0</ID>44 </input>
+<input>
+<ID>IN_1</ID>43 </input>
+<input>
+<ID>IN_2</ID>42 </input>
+<input>
+<ID>IN_3</ID>41 </input>
+<input>
+<ID>IN_4</ID>40 </input>
+<input>
+<ID>IN_5</ID>39 </input>
+<input>
+<ID>IN_6</ID>38 </input>
+<input>
+<ID>IN_7</ID>37 </input>
+<output>
+<ID>OUT</ID>48 </output>
+<input>
+<ID>SEL_0</ID>47 </input>
+<input>
+<ID>SEL_1</ID>46 </input>
+<input>
+<ID>SEL_2</ID>45 </input>
+<gparam>angle 0.0</gparam>
+<lparam>INPUT_BITS 8</lparam></gate>
+<gate>
+<ID>67</ID>
+<type>AA_TOGGLE</type>
+<position>60.5,-12</position>
+<output>
+<ID>OUT_0</ID>37 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>68</ID>
+<type>AA_TOGGLE</type>
+<position>57,-14</position>
+<output>
+<ID>OUT_0</ID>38 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>69</ID>
+<type>AA_TOGGLE</type>
+<position>56,-16.5</position>
+<output>
+<ID>OUT_0</ID>39 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>70</ID>
+<type>AA_TOGGLE</type>
+<position>53,-19.5</position>
+<output>
+<ID>OUT_0</ID>40 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 0</lparam></gate>
+<gate>
+<ID>71</ID>
+<type>AA_TOGGLE</type>
+<position>49.5,-22</position>
+<output>
+<ID>OUT_0</ID>41 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>72</ID>
+<type>AA_TOGGLE</type>
+<position>49,-24.5</position>
+<output>
+<ID>OUT_0</ID>42 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 0</lparam></gate>
+<gate>
+<ID>73</ID>
+<type>AA_TOGGLE</type>
+<position>49,-27</position>
+<output>
+<ID>OUT_0</ID>43 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 0</lparam></gate>
+<gate>
+<ID>74</ID>
+<type>AA_TOGGLE</type>
+<position>50,-30</position>
+<output>
+<ID>OUT_0</ID>44 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 0</lparam></gate>
+<gate>
+<ID>75</ID>
+<type>AA_TOGGLE</type>
+<position>68.5,-9.5</position>
+<output>
+<ID>OUT_0</ID>45 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 270</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>76</ID>
+<type>AA_TOGGLE</type>
+<position>71.5,-10</position>
+<output>
+<ID>OUT_0</ID>46 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 270</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>77</ID>
+<type>AA_TOGGLE</type>
+<position>74,-10.5</position>
+<output>
+<ID>OUT_0</ID>47 </output>
+<gparam>CLICK_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 270</gparam>
+<lparam>OUTPUT_BITS 1</lparam>
+<lparam>OUTPUT_NUM 1</lparam></gate>
+<gate>
+<ID>78</ID>
+<type>GA_LED</type>
+<position>75.5,-23.5</position>
+<input>
+<ID>N_in0</ID>48 </input>
+<gparam>LED_BOX -0.76,-0.76,0.76,0.76</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>79</ID>
+<type>AA_LABEL</type>
+<position>80,-23.5</position>
+<gparam>LABEL_TEXT Cout</gparam>
+<gparam>TEXT_HEIGHT 1</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>80</ID>
+<type>AA_LABEL</type>
+<position>68.5,-6.5</position>
+<gparam>LABEL_TEXT Cin</gparam>
+<gparam>TEXT_HEIGHT 1</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>81</ID>
+<type>AA_LABEL</type>
+<position>72,-7</position>
+<gparam>LABEL_TEXT B</gparam>
+<gparam>TEXT_HEIGHT 1</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>82</ID>
+<type>AA_LABEL</type>
+<position>74,-8</position>
+<gparam>LABEL_TEXT A</gparam>
+<gparam>TEXT_HEIGHT 1</gparam>
+<gparam>angle 0.0</gparam></gate>
+<gate>
+<ID>83</ID>
+<type>AA_LABEL</type>
+<position>55.5,-33</position>
+<gparam>LABEL_TEXT 0 start from bottom</gparam>
+<gparam>TEXT_HEIGHT 2</gparam>
+<gparam>angle 0</gparam></gate>
+<wire>
+<ID>25</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>11,-22.5,11,-14.5</points>
+<intersection>-22.5 2</intersection>
+<intersection>-14.5 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>8.5,-14.5,11,-14.5</points>
+<connection>
+<GID>34</GID>
+<name>OUT_0</name></connection>
+<intersection>11 0</intersection></hsegment>
+<hsegment>
+<ID>2</ID>
+<points>11,-22.5,14.5,-22.5</points>
+<connection>
+<GID>19</GID>
+<name>IN_7</name></connection>
+<intersection>11 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>26</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>5,-16.5,9.5,-16.5</points>
+<connection>
+<GID>36</GID>
+<name>OUT_0</name></connection>
+<intersection>9.5 3</intersection></hsegment>
+<vsegment>
+<ID>3</ID>
+<points>9.5,-23.5,9.5,-16.5</points>
+<intersection>-23.5 4</intersection>
+<intersection>-16.5 1</intersection></vsegment>
+<hsegment>
+<ID>4</ID>
+<points>9.5,-23.5,14.5,-23.5</points>
+<connection>
+<GID>19</GID>
+<name>IN_6</name></connection>
+<intersection>9.5 3</intersection></hsegment></shape></wire>
+<wire>
+<ID>27</ID>
+<shape>
+<vsegment>
+<ID>4</ID>
+<points>6,-24.5,6,-19</points>
+<intersection>-24.5 6</intersection>
+<intersection>-19 8</intersection></vsegment>
+<hsegment>
+<ID>6</ID>
+<points>6,-24.5,14.5,-24.5</points>
+<connection>
+<GID>19</GID>
+<name>IN_5</name></connection>
+<intersection>6 4</intersection></hsegment>
+<hsegment>
+<ID>8</ID>
+<points>4,-19,6,-19</points>
+<connection>
+<GID>37</GID>
+<name>OUT_0</name></connection>
+<intersection>6 4</intersection></hsegment></shape></wire>
+<wire>
+<ID>28</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>4,-25,14.5,-25</points>
+<intersection>4 3</intersection>
+<intersection>14.5 5</intersection></hsegment>
+<vsegment>
+<ID>3</ID>
+<points>4,-25,4,-22</points>
+<intersection>-25 1</intersection>
+<intersection>-22 4</intersection></vsegment>
+<hsegment>
+<ID>4</ID>
+<points>1,-22,4,-22</points>
+<connection>
+<GID>39</GID>
+<name>OUT_0</name></connection>
+<intersection>4 3</intersection></hsegment>
+<vsegment>
+<ID>5</ID>
+<points>14.5,-25.5,14.5,-25</points>
+<connection>
+<GID>19</GID>
+<name>IN_4</name></connection>
+<intersection>-25 1</intersection></vsegment></shape></wire>
+<wire>
+<ID>29</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>-1.5,-26,14.5,-26</points>
+<intersection>-1.5 5</intersection>
+<intersection>14.5 4</intersection></hsegment>
+<vsegment>
+<ID>4</ID>
+<points>14.5,-26.5,14.5,-26</points>
+<connection>
+<GID>19</GID>
+<name>IN_3</name></connection>
+<intersection>-26 1</intersection></vsegment>
+<vsegment>
+<ID>5</ID>
+<points>-1.5,-26,-1.5,-24.5</points>
+<intersection>-26 1</intersection>
+<intersection>-24.5 6</intersection></vsegment>
+<hsegment>
+<ID>6</ID>
+<points>-2.5,-24.5,-1.5,-24.5</points>
+<connection>
+<GID>41</GID>
+<name>OUT_0</name></connection>
+<intersection>-1.5 5</intersection></hsegment></shape></wire>
+<wire>
+<ID>30</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>0.5,-27.5,14.5,-27.5</points>
+<connection>
+<GID>19</GID>
+<name>IN_2</name></connection>
+<intersection>0.5 2</intersection></hsegment>
+<vsegment>
+<ID>2</ID>
+<points>0.5,-27.5,0.5,-27</points>
+<intersection>-27.5 1</intersection>
+<intersection>-27 3</intersection></vsegment>
+<hsegment>
+<ID>3</ID>
+<points>-3,-27,0.5,-27</points>
+<connection>
+<GID>43</GID>
+<name>OUT_0</name></connection>
+<intersection>0.5 2</intersection></hsegment></shape></wire>
+<wire>
+<ID>31</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>-1,-28.5,14.5,-28.5</points>
+<connection>
+<GID>19</GID>
+<name>IN_1</name></connection>
+<intersection>-1 2</intersection></hsegment>
+<vsegment>
+<ID>2</ID>
+<points>-1,-29.5,-1,-28.5</points>
+<intersection>-29.5 3</intersection>
+<intersection>-28.5 1</intersection></vsegment>
+<hsegment>
+<ID>3</ID>
+<points>-3,-29.5,-1,-29.5</points>
+<connection>
+<GID>45</GID>
+<name>OUT_0</name></connection>
+<intersection>-1 2</intersection></hsegment></shape></wire>
+<wire>
+<ID>32</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>14.5,-32.5,14.5,-29.5</points>
+<connection>
+<GID>19</GID>
+<name>IN_0</name></connection>
+<intersection>-32.5 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>-2,-32.5,14.5,-32.5</points>
+<connection>
+<GID>47</GID>
+<name>OUT_0</name></connection>
+<intersection>14.5 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>33</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>14.5,-20.5,14.5,-14</points>
+<connection>
+<GID>49</GID>
+<name>OUT_0</name></connection>
+<intersection>-20.5 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>14.5,-20.5,16.5,-20.5</points>
+<connection>
+<GID>19</GID>
+<name>SEL_2</name></connection>
+<intersection>14.5 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>34</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>17.5,-20.5,17.5,-14.5</points>
+<connection>
+<GID>19</GID>
+<name>SEL_1</name></connection>
+<connection>
+<GID>51</GID>
+<name>OUT_0</name></connection></vsegment></shape></wire>
+<wire>
+<ID>35</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>20,-20.5,20,-15</points>
+<connection>
+<GID>53</GID>
+<name>OUT_0</name></connection>
+<intersection>-20.5 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>18.5,-20.5,20,-20.5</points>
+<connection>
+<GID>19</GID>
+<name>SEL_0</name></connection>
+<intersection>20 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>36</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>20.5,-26,20.5,-26</points>
+<connection>
+<GID>19</GID>
+<name>OUT</name></connection>
+<connection>
+<GID>55</GID>
+<name>N_in0</name></connection></vsegment></shape></wire>
+<wire>
+<ID>37</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>65,-20,65,-12</points>
+<intersection>-20 2</intersection>
+<intersection>-12 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>62.5,-12,65,-12</points>
+<connection>
+<GID>67</GID>
+<name>OUT_0</name></connection>
+<intersection>65 0</intersection></hsegment>
+<hsegment>
+<ID>2</ID>
+<points>65,-20,68.5,-20</points>
+<connection>
+<GID>66</GID>
+<name>IN_7</name></connection>
+<intersection>65 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>38</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>59,-14,63.5,-14</points>
+<connection>
+<GID>68</GID>
+<name>OUT_0</name></connection>
+<intersection>63.5 3</intersection></hsegment>
+<vsegment>
+<ID>3</ID>
+<points>63.5,-21,63.5,-14</points>
+<intersection>-21 4</intersection>
+<intersection>-14 1</intersection></vsegment>
+<hsegment>
+<ID>4</ID>
+<points>63.5,-21,68.5,-21</points>
+<connection>
+<GID>66</GID>
+<name>IN_6</name></connection>
+<intersection>63.5 3</intersection></hsegment></shape></wire>
+<wire>
+<ID>39</ID>
+<shape>
+<vsegment>
+<ID>4</ID>
+<points>60,-22,60,-16.5</points>
+<intersection>-22 6</intersection>
+<intersection>-16.5 8</intersection></vsegment>
+<hsegment>
+<ID>6</ID>
+<points>60,-22,68.5,-22</points>
+<connection>
+<GID>66</GID>
+<name>IN_5</name></connection>
+<intersection>60 4</intersection></hsegment>
+<hsegment>
+<ID>8</ID>
+<points>58,-16.5,60,-16.5</points>
+<connection>
+<GID>69</GID>
+<name>OUT_0</name></connection>
+<intersection>60 4</intersection></hsegment></shape></wire>
+<wire>
+<ID>40</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>58,-22.5,68.5,-22.5</points>
+<intersection>58 3</intersection>
+<intersection>68.5 5</intersection></hsegment>
+<vsegment>
+<ID>3</ID>
+<points>58,-22.5,58,-19.5</points>
+<intersection>-22.5 1</intersection>
+<intersection>-19.5 4</intersection></vsegment>
+<hsegment>
+<ID>4</ID>
+<points>55,-19.5,58,-19.5</points>
+<connection>
+<GID>70</GID>
+<name>OUT_0</name></connection>
+<intersection>58 3</intersection></hsegment>
+<vsegment>
+<ID>5</ID>
+<points>68.5,-23,68.5,-22.5</points>
+<connection>
+<GID>66</GID>
+<name>IN_4</name></connection>
+<intersection>-22.5 1</intersection></vsegment></shape></wire>
+<wire>
+<ID>41</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>52.5,-23.5,68.5,-23.5</points>
+<intersection>52.5 5</intersection>
+<intersection>68.5 4</intersection></hsegment>
+<vsegment>
+<ID>4</ID>
+<points>68.5,-24,68.5,-23.5</points>
+<connection>
+<GID>66</GID>
+<name>IN_3</name></connection>
+<intersection>-23.5 1</intersection></vsegment>
+<vsegment>
+<ID>5</ID>
+<points>52.5,-23.5,52.5,-22</points>
+<intersection>-23.5 1</intersection>
+<intersection>-22 6</intersection></vsegment>
+<hsegment>
+<ID>6</ID>
+<points>51.5,-22,52.5,-22</points>
+<connection>
+<GID>71</GID>
+<name>OUT_0</name></connection>
+<intersection>52.5 5</intersection></hsegment></shape></wire>
+<wire>
+<ID>42</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>54.5,-25,68.5,-25</points>
+<connection>
+<GID>66</GID>
+<name>IN_2</name></connection>
+<intersection>54.5 2</intersection></hsegment>
+<vsegment>
+<ID>2</ID>
+<points>54.5,-25,54.5,-24.5</points>
+<intersection>-25 1</intersection>
+<intersection>-24.5 3</intersection></vsegment>
+<hsegment>
+<ID>3</ID>
+<points>51,-24.5,54.5,-24.5</points>
+<connection>
+<GID>72</GID>
+<name>OUT_0</name></connection>
+<intersection>54.5 2</intersection></hsegment></shape></wire>
+<wire>
+<ID>43</ID>
+<shape>
+<hsegment>
+<ID>1</ID>
+<points>53,-26,68.5,-26</points>
+<connection>
+<GID>66</GID>
+<name>IN_1</name></connection>
+<intersection>53 2</intersection></hsegment>
+<vsegment>
+<ID>2</ID>
+<points>53,-27,53,-26</points>
+<intersection>-27 3</intersection>
+<intersection>-26 1</intersection></vsegment>
+<hsegment>
+<ID>3</ID>
+<points>51,-27,53,-27</points>
+<connection>
+<GID>73</GID>
+<name>OUT_0</name></connection>
+<intersection>53 2</intersection></hsegment></shape></wire>
+<wire>
+<ID>44</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>68.5,-30,68.5,-27</points>
+<connection>
+<GID>66</GID>
+<name>IN_0</name></connection>
+<intersection>-30 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>52,-30,68.5,-30</points>
+<connection>
+<GID>74</GID>
+<name>OUT_0</name></connection>
+<intersection>68.5 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>45</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>68.5,-18,68.5,-11.5</points>
+<connection>
+<GID>75</GID>
+<name>OUT_0</name></connection>
+<intersection>-18 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>68.5,-18,70.5,-18</points>
+<connection>
+<GID>66</GID>
+<name>SEL_2</name></connection>
+<intersection>68.5 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>46</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>71.5,-18,71.5,-12</points>
+<connection>
+<GID>66</GID>
+<name>SEL_1</name></connection>
+<connection>
+<GID>76</GID>
+<name>OUT_0</name></connection></vsegment></shape></wire>
+<wire>
+<ID>47</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>74,-18,74,-12.5</points>
+<connection>
+<GID>77</GID>
+<name>OUT_0</name></connection>
+<intersection>-18 1</intersection></vsegment>
+<hsegment>
+<ID>1</ID>
+<points>72.5,-18,74,-18</points>
+<connection>
+<GID>66</GID>
+<name>SEL_0</name></connection>
+<intersection>74 0</intersection></hsegment></shape></wire>
+<wire>
+<ID>48</ID>
+<shape>
+<vsegment>
+<ID>0</ID>
+<points>74.5,-23.5,74.5,-23.5</points>
+<connection>
+<GID>66</GID>
+<name>OUT</name></connection>
+<connection>
+<GID>78</GID>
+<name>N_in0</name></connection></vsegment></shape></wire></page 0>
+<page 1>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 1>
+<page 2>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 2>
+<page 3>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 3>
+<page 4>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 4>
+<page 5>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 5>
+<page 6>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 6>
+<page 7>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 7>
+<page 8>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 8>
+<page 9>
+<PageViewport>0,0,113.8,-54.9</PageViewport></page 9></circuit>
